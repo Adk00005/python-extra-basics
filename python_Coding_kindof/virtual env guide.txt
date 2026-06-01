@@ -1,0 +1,4 @@
+To activate virtual environment - "python -m venv venv" -- then --> ".\.venv\Scripts\Activate.ps1"
+To deactivate it - "deactivate"
+**  production me kaam karne hai to very much necessary.
+
